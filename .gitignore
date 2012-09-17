@@ -30,3 +30,5 @@ _ReSharper*/*
 App_Data/HelpIndex
 *.userprefs
 AutoBidLogs
+config.bat
+node_modules
